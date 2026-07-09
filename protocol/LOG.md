@@ -13,3 +13,4 @@
 2026-07-09T15:45 | main | fixed stale INSTALL_PROMPT.md/README.md (v1 subfolder layout + old cadence claims) to match v2 flat-file reality; git init + push to existing empty lokigod69/ProtocolOS | evidence: see below
 2026-07-09T15:50 | main | pushed to github.com/lokigod69/ProtocolOS (public, main branch) | evidence: gh api contents/SKILL.md returns v2 content; git log 1013fea; working tree clean
 2026-07-09T16:15 | main | v2.1 delegation layer (delegation.md + conditional SKILL.md section, docs+changelog updated) mirrored repo<->runtime | evidence: diff MIRROR OK; SKILL 4224B + delegation 2818B
+2026-07-09T16:20 | main | v2.1 pushed to github.com/lokigod69/ProtocolOS | evidence: git push output new commit on main
