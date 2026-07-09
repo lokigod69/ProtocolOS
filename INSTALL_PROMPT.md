@@ -24,6 +24,8 @@ Install Protocol OS as my global Claude Code skill from this repo. This is v2 ("
    ```
    Copy `SKILL.md` and `CHANGELOG.md` as-is; copy the six reference files into `references/`. If `~/.claude/skills/` didn't exist before, tell me to restart Claude Code once so the directory gets picked up.
 
+   Also copy this repo's `commands/` folder into `~/.claude/commands/` — three tiny slash aliases (`/protocol-os`, `/protocol`, `/s`) that all invoke the skill in the current project. Optional (the skill auto-triggers by its description regardless), but nice to have.
+
    `delegation.md` assumes the codex plugin (`codex:rescue` etc.) is installed on this machine — it is, on both of mine. If it genuinely isn't reachable here, install anyway; the section deactivates itself.
 
 4. **Verify:** list `~/.claude/skills/protocol-os/` and `references/` to confirm all 8 files landed; confirm `SKILL.md`'s frontmatter parses (`name:` + `description:` present) and its first content line reads "Protocol OS (v2 — token-thrift)". Report back with a simple pass/fail — no dry run needed, this version is already proven on the source machine.
