@@ -2,6 +2,12 @@
 Newest first. Never delete a decision — mark it `⚠️ superseded → [[#the newer one]]` instead.
 Wrong turns are part of the memory.
 
+## 2026-07-09 — Delegation lives in the skill, not CLAUDE.md; conditional by capability, not by model name alone
+**Status:** active
+**Decision:** The Fable-era orchestrator layer is `references/delegation.md` + a 2-line conditional section in SKILL.md. It activates only when the main model is top-tier AND executors are reachable, so the same skill files run unmodified under Codex, Sonnet, or on machines without the codex plugin. It is NOT written into per-project CLAUDE.md files or NEXT_STEP paste blocks.
+**Why:** protocol-os already loads in every session of every project — one edit propagates everywhere, including the 20-window parallel workflow, with zero per-project maintenance. A self-contained file + marked section makes later removal one sentence. Capability-based activation means no divergent per-runtime variants of the protocol.
+**Rejected:** Putting it in each project's CLAUDE.md (N copies to maintain and later strip); a separate "protocol-os-fable" skill (two skills to keep in sync); 50+ subagent swarms from the X posts (speed theater — the human optimizes for quality and efficiency, not wall-clock).
+
 ## 2026-07-09 — protocol-os v2: checkpoint cadence replaces write-every-step
 **Status:** active
 **Decision:** Protocol state files (NEXT_STEP.md, BOARD.md) are rewritten and the Status Block emitted only at checkpoints — context ~70%, session end, human-gate, or before risky actions. Between checkpoints: one protocol/LOG.md line per step, and sessions continue working instead of stopping to report. Onboarding flows live in references/flows.md; brain-integration.md is read on demand, not per session. Token thrift is Iron Rule 7, including a supersede clause so v1 paste blocks upgrade themselves at each project's next checkpoint.

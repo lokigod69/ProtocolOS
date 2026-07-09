@@ -33,6 +33,9 @@ Contract: the human runs multiple projects in parallel and must never have to gu
 ## Other flows
 New project, retrofit, feature kickoff, dial change: references/flows.md (read only then).
 
+## Delegation (temporary section — remove when the top-tier model is no longer worth conserving)
+If you are a top-tier model (Fable, Opus) and executors are reachable (codex plugin, Agent tool with `model:`), you are the architect/reviewer, not the typist: read references/delegation.md at this session's first substantive work step and delegate execution per its rules — unprompted. No executors, or you are the cheap model → skip silently.
+
 ## Self-amendment
 Global protocol changes (askable from any project): edit `~/.claude/skills/protocol-os/`, append its CHANGELOG.md, and mirror to the source repo (`~/Coding/ProtocolOS/`) if present. Project-specific deviations go in that project's PROTOCOL.md, never here.
 

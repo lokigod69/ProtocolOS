@@ -2,7 +2,7 @@
 
 The operating protocol between you and the AI, installed once at system level, adapted per project. Companion to Brain OS: **the brain remembers, the protocol coordinates.** Its whole purpose: you never have to guess what happened, what's next, or what YOU need to do — across any number of parallel projects and chats.
 
-Current version: **v2 "token-thrift"** (2026-07-09) — checkpoint-based cadence instead of write-every-step, so the skill costs far less of your usage. See `CHANGELOG.md`.
+Current version: **v2.1 "token-thrift + delegation"** (2026-07-09) — checkpoint-based cadence instead of write-every-step, plus an orchestrator layer: when a top-tier model (Fable/Opus) runs a session, it automatically delegates execution to cheaper models (codex, sonnet subagents) and keeps the architect/reviewer/guarantor role itself. Quality is unchanged — every executor result is verified by the orchestrator before it counts. Remove the delegation layer later with one sentence ("change protocol-os: drop delegation"). See `CHANGELOG.md`.
 
 ## Install (once per machine)
 1. `git clone` this repo anywhere (e.g. `~/dev/ProtocolOS`), or `git pull` if already cloned.
@@ -37,9 +37,10 @@ ProtocolOS/
   templates.md               ← exact file templates (NEXT_STEP, BOARD, ...)
   workstreams.md             ← parallel chats without collisions
   brain-integration.md       ← wired to this human's Second Brain Protocol
+  delegation.md              ← orchestrator layer: top-tier model delegates, reviews, guarantees (removable)
   system-upgrade-prompts.md  ← staged prompts for other global-skill upgrades (decoder, harvest, history-miner, ...)
   memory/                    ← this repo's OWN Second Brain (about ProtocolOS itself, not a template)
   protocol/                  ← this repo's OWN protocol state (about ProtocolOS itself, not a template)
   decoder/                   ← output of running the decoder skill on this repo
 ```
-The five `references/*` files above (`modes.md` … `brain-integration.md`) live flat at repo root; the install step nests them under `references/` only in the installed copy at `~/.claude/skills/protocol-os/references/`.
+The six `references/*` files above (`modes.md` … `delegation.md`) live flat at repo root; the install step nests them under `references/` only in the installed copy at `~/.claude/skills/protocol-os/references/`.
