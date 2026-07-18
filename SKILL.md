@@ -30,6 +30,9 @@ Contract: the human runs multiple projects in parallel and must never have to gu
 🧑 <human action, or "nothing needed">
 ```
 
+## Pulse (Orrery fleet telemetry — tracked projects only)
+A project is Orrery-tracked iff a line in its protocol/PROTOCOL.md starts with `Orrery-tracked` (optionally as a `- ` list item). Tracked projects only: every NEXT_STEP.md rewrite and every checkpoint also rewrites `protocol/pulse.json` (schema + validator in the Orrery repo — `D:\CODING\Orrery`, Mac `~/Coding/Orrery`: `node spec/validate.mjs <path>`; run it when that repo is reachable). Serialize only what BOARD.md/NEXT_STEP.md/LOG.md already establish — if a milestone's done-ness is uncertain, it is not done; never write a `percent` field. The Status Block's final line becomes `📡 pulse.json updated: yes`. Onboarding/retrofit (flows A/B) asks once whether the project is Orrery-tracked; if yes, elicit definition_of_100 and weighted milestones, write the initial pulse, and note the flag in PROTOCOL.md. Untracked projects: this section is a strict no-op — no pulse file, no extra questions, nothing changes.
+
 ## Other flows
 New project, retrofit, feature kickoff, dial change: references/flows.md (read only then).
 

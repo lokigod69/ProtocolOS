@@ -6,9 +6,9 @@
 This project runs under protocol-os (global skill). At session start read protocol/PROTOCOL.md,
 then the active workstream's NEXT_STEP.md, verify state, then work. Iron Rules apply.
 ```
-First checkpoint.
+Ask once: Orrery-tracked? (SKILL.md → Pulse). First checkpoint.
 
-**B. Retrofit existing project.** Read before touching (CLAUDE.md, docs, brain, repo structure); do NOT restructure. Interview only for what can't be inferred (mode, current priorities). If a brain exists, seed BOARD.md and the first NEXT_STEP.md from `memory/INDEX.md` + `STATE.md` ("Next actions" → `▶ Next`). Register in CLAUDE.md. Checkpoint.
+**B. Retrofit existing project.** Read before touching (CLAUDE.md, docs, brain, repo structure); do NOT restructure. Interview only for what can't be inferred (mode, current priorities). If a brain exists, seed BOARD.md and the first NEXT_STEP.md from `memory/INDEX.md` + `STATE.md` ("Next actions" → `▶ Next`). Register in CLAUDE.md. Ask once: Orrery-tracked? (SKILL.md → Pulse). Checkpoint.
 
 **C. Feature kickoff** (inside an onboarded project). Confirm mode for this feature (may differ from project default). Write a phased plan with acceptance gates into the project's doc structure. Open a workstream (workstreams.md) with its own NEXT_STEP.md. Checkpoint.
 
