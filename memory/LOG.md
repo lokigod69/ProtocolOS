@@ -2,6 +2,12 @@
 Newest first. Append-only — entries are never rewritten.
 When this file exceeds ~300 lines, move the oldest half to `archive/log-2026.md`.
 
+## 2026-08-05 — Sync push: both repos to GitHub main
+- **Changed:** Housekeeping only. Committed pending VS Code theme tweak (.vscode/settings.json) and pushed it plus the previously unpushed v2.2 pulse-emitter commit (39d02d2) to origin/main (now 702f60b). Also pushed SecondBrainOS: committed PROJECTS.md registering ~30 new project brains (now f94e306 on lokigod69/SecondBrain). Verified installed skills vs repos: brain-init/save/audit byte-identical; protocol-os SKILL.md differs only by the deliberate Windows/Mac path split (left alone per memory).
+- **Files:** .vscode/settings.json; D:\CODING\SecondBrainOS\PROJECTS.md
+- **Commits:** 702f60b (theme), f94e306 (SecondBrain)
+- **Open:** none from this session.
+
 ## 2026-07-09 (later) — v2.1 delegation layer; repo pushed to GitHub
 - **Changed:** (1) Repo git-initialized and pushed to github.com/lokigod69/ProtocolOS (public, main) after fixing stale INSTALL_PROMPT.md/README.md (they described a v1 `skill/protocol-os/` subfolder that never matched the flat root layout). Windows install = clone + paste INSTALL_PROMPT.md. (2) v2.1: new `delegation.md` reference + 2-line conditional section in SKILL.md — top-tier main model (Fable/Opus) auto-delegates execution to codex (`codex:rescue`, strongest configured GPT) and sonnet/opus subagents, keeps architecture/prompt-writing/ALL verification/protocol+brain writes itself; deactivates silently on cheap models or executor-less machines; removable with one sentence ("drop delegation"). Motivated by field reports that Fable-as-coordinator matches Fable-as-worker at ≤half the quota. Quality rule explicit: token conservation never outranks output quality.
 - **Files:** delegation.md (new), SKILL.md, INSTALL_PROMPT.md, README.md, CHANGELOG.md (+ v1.0 date fix), .gitignore — mirrored to ~/.claude/skills/protocol-os/; memory/*, protocol/*
